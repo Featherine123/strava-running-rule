@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>毎週5KMチャレンジ</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5f5;margin:0;color:#333}
+header{background:#fc4c02;color:#fff;padding:28px;text-align:center}
+.container{max-width:900px;margin:24px auto;background:#fff;padding:24px;border-radius:10px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+button{padding:10px 18px;margin:0 5px;border:none;border-radius:6px;background:#fc4c02;color:#fff;cursor:pointer}
+h2{color:#fc4c02;border-bottom:2px solid #eee;padding-bottom:6px}
+.hidden{display:none}
+footer{text-align:center;color:#777;padding:20px}
+li{margin:8px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>毎週5KMチャレンジ</h1>
+<p>～ 小さな一歩から始めよう ～</p>
+<div>
+<button onclick="show('vi')">🇻🇳 Tiếng Việt</button>
+<button onclick="show('jp')">🇯🇵 日本語</button>
+</div>
+</header>
+
+<div class="container">
+
+<div id="vi">
+<h2>Giới thiệu</h2>
+<p>Thử thách khuyến khích hình thành thói quen chạy bộ đều đặn thông qua mục tiêu tối thiểu 5 km mỗi tuần trong 4 tuần.</p>
+
+<h2>Thể lệ</h2>
+<ul>
+<li>Mỗi tuần hoàn thành tối thiểu <b>5 km</b>.</li>
+<li>Pace trung bình của từng hoạt động không chậm hơn <b>8:30/km</b>.</li>
+<li>Mỗi hoạt động hợp lệ từ <b>1 km</b> trở lên.</li>
+<li>Kết quả được ghi nhận thông qua <b>Strava</b>.</li>
+<li>Chia sẻ kết quả chạy hằng ngày lên nhóm Strava của chương trình.</li>
+<li>Hoạt động sau <b>21:00 Chủ nhật</b> được tính cho tuần kế tiếp (trừ tuần cuối).</li>
+<li>Tổng quãng đường mỗi tuần được làm tròn xuống đến <b>100 m</b>.</li>
+</ul>
+
+<h2>Điều kiện hoàn thành</h2>
+<ul>
+<li>Hoàn thành tối thiểu 5 km mỗi tuần trong 4 tuần.</li>
+<li>Mọi hoạt động phải đáp ứng đầy đủ thể lệ.</li>
+</ul>
+
+<h2>Xếp hạng</h2>
+<ol>
+<li>Tổng quãng đường chạy hợp lệ của toàn chương trình.</li>
+<li>Nếu bằng nhau: người có số buổi chạy hợp lệ nhiều hơn.</li>
+<li>Nếu vẫn bằng nhau: người có pace trung bình toàn chương trình tốt hơn.</li>
+<li>Nếu vẫn bằng nhau: Ban Tổ chức quyết định.</li>
+</ol>
+
+<h2>Vinh danh</h2>
+<ul>
+<li>Tất cả người hoàn thành nhận <b>Huy hiệu Hoàn thành</b>.</li>
+<li>Top 3 nhận thêm phần quà (cúp, bình nước hoặc quà tương đương).</li>
+</ul>
+</div>
+
+<div id="jp" class="hidden">
+<h2>イベント概要</h2>
+<p>4週間にわたり、毎週5km以上のランニングを継続することで、運動習慣を身につけることを目的としたチャレンジです。</p>
+
+<h2>ルール</h2>
+<ul>
+<li>毎週<b>5km以上</b>走ること。</li>
+<li>各アクティビティの平均ペースは<b>8分30秒/km以内</b>であること。</li>
+<li>1回の有効なランは<b>1km以上</b>であること。</li>
+<li>記録は<b>Strava</b>で管理します。</li>
+<li>毎日のランニング結果をStravaグループへ共有してください。</li>
+<li>日曜日21:00以降の記録は翌週扱い（最終週を除く）。</li>
+<li>週間走行距離は100m単位で切り捨てます。</li>
+</ul>
+
+<h2>完走条件</h2>
+<ul>
+<li>4週間連続で毎週5km以上達成すること。</li>
+<li>すべての記録がルールを満たしていること。</li>
+</ul>
+
+<h2>順位決定</h2>
+<ol>
+<li>4週間の合計有効走行距離。</li>
+<li>同距離の場合、有効ラン回数が多い方。</li>
+<li>さらに同じ場合、全期間の平均ペースが速い方。</li>
+<li>それでも同順位の場合は運営が決定します。</li>
+</ol>
+
+<h2>表彰</h2>
+<ul>
+<li>完走者全員に完走バッジを贈呈。</li>
+<li>上位3名にはトロフィー、ボトルなどの賞品を贈呈。</li>
+</ul>
+</div>
+</div>
+
+<footer>毎週5KMチャレンジ © 2026</footer>
+<script>
+function show(lang){
+document.getElementById('vi').classList.toggle('hidden',lang!=='vi');
+document.getElementById('jp').classList.toggle('hidden',lang!=='jp');
+}
+</script>
+</body>
+</html>
